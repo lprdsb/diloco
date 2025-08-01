@@ -1,0 +1,8 @@
+wandb/*
+data/*
+*ipynb
+logs/*
+c4_en
+150_ckpt
+output
+*.log
